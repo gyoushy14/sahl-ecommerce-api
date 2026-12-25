@@ -150,7 +150,7 @@ Every provider interaction writes a `payment_attempts` row — `attemptNumber`,
 what makes "we retried 3 times, the 2nd timed out" verifiable rather than
 anecdotal.
 
-## Failure-mode decisions (interview highlights)
+## Failure-mode decisions
 
 - **Idempotency is enforced by the database, not the application thread** —
   two pods racing on the same key cannot double-charge.

@@ -1,8 +1,7 @@
 # NestJS architecture — where every framework piece lives
 
 This project deliberately demonstrates **every common NestJS building block**
-and explains *why* it is placed where it is. This is the file to open when an
-interviewer asks "walk me through how you structured a NestJS app."
+and explains *why* it is placed where it is.
 
 ## Request pipeline (in order)
 
@@ -73,7 +72,7 @@ expressInstance.use('/express', rawExpressRouter);
 Routes: `GET /express/health`, `GET /express/demo`, `POST /express/echo`
 (parses `req.body` via the JSON parser NestJS configured).
 
-**Ordering gotcha (worth knowing for interviews):** NestJS registers its own
+**Ordering gotcha:** NestJS registers its own
 global 404 handler during `app.init()`. If middleware/routers are mounted with
 `app.use(...)`/`expressInstance.use(...)` **after** `init()`, requests never
 reach them — they hit the 404 handler first. In `main.ts` (and in the test

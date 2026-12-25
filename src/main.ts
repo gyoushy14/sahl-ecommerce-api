@@ -69,7 +69,7 @@ async function bootstrap(): Promise<void> {
     .setTitle('SAHL Ecommerce API')
     .setDescription(
       [
-        'Interview-ready ecommerce backend (NestJS + Express + TypeORM + PostgreSQL).',
+        'Ecommerce API (NestJS + Express + TypeORM + PostgreSQL).',
         'Authentication: JWT access + rotating refresh tokens. RBAC: user / manager / admin.',
         'Demonstrates: ACID transactions, deadlock-aware locking, N+1 prevention,',
         'keyset pagination, idempotent payments, bounded retries, HMAC webhooks.',

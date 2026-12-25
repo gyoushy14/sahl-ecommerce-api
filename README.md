@@ -1,9 +1,9 @@
-# SAHL Ecommerce Backend
+# Ecommerce API: NestJS and PostgreSQL
 
-An **interview-ready** ecommerce backend built with **Node.js / TypeScript / NestJS (Express adapter) / TypeORM / PostgreSQL**, packaged for Docker, tested end-to-end, and documented. Everything in this repo actually runs: install, build, lint, unit tests, e2e tests, migrations, seed, and server startup are all exercised and green.
+An ecommerce backend built with **Node.js / TypeScript / NestJS (Express adapter) / TypeORM / PostgreSQL**, packaged for Docker, tested end-to-end, and documented.
 
 ```
-D:\SAHL
+sahl-ecommerce-api/
 ├── src/
 │   ├── main.ts                 # bootstrap: helmet, CORS, pipes, Swagger, raw /express mount
 │   ├── app.module.ts           # root module: guards/interceptors/filters registered globally
@@ -30,7 +30,7 @@ D:\SAHL
 | Orders | Server-authoritative pricing, **price snapshots**, state machine, **transactional** placement with deterministic lock order + deadlock retry, refunds only after commit |
 | Catalog | **Cursor (keyset) pagination by default** (stable under concurrent inserts), offset opt-in via `?page=`, filters (category / price / inStock / search) — one SQL statement, no N+1 |
 | API hardening | 401 vs 403, correlation IDs, uniform error envelope, Helmet, CORS, throttling, body-size limits, DTO validation, secure error responses |
-| Platform | NestJS (**middleware, guards, pipes, interceptors, filters all demonstrated**), raw Express router at `/express`, Swagger at `/docs`, structured logging |
+| Platform | NestJS (middleware, guards, pipes, interceptors, filters), raw Express router at `/express`, Swagger at `/docs`, structured logging |
 
 ## Quickstart
 

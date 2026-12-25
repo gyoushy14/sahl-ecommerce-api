@@ -92,7 +92,7 @@ Roles: `user` (default) → `manager` → `admin`.
 - Secrets must pass Joi validation (`JWT_ACCESS_SECRET` ≥ 16 chars etc.) or
   the app refuses to boot — see `src/config/env.validation.ts`.
 
-## For interview questions
+## Design decisions
 
 - **Why argon2 over bcrypt?** Argons is the OWASP-recommended PHC winner:
   memory-hard by default (bcrypt is CPU-bound and vulnerable to GPU arrays),

@@ -49,7 +49,7 @@ export async function createTestApp(): Promise<INestApplication> {
     app,
     new DocumentBuilder()
       .setTitle('SAHL Ecommerce API')
-      .setDescription('Interview-ready ecommerce backend (NestJS + TypeORM + PostgreSQL)')
+      .setDescription('Ecommerce API (NestJS + TypeORM + PostgreSQL)')
       .setVersion('1.0.0')
       .addBearerAuth()
       .build(),

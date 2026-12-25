@@ -1,7 +1,7 @@
 {
   "name": "sahl-ecommerce-api",
   "version": "1.0.0",
-  "description": "Interview-ready Ecommerce Backend - NestJS + Express + TypeORM + PostgreSQL",
+  "description": "Ecommerce API - NestJS + Express + TypeORM + PostgreSQL",
   "private": true,
   "license": "MIT",
   "scripts": {

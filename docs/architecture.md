@@ -140,7 +140,7 @@ Rationale:
 - The domain logic does not touch SQL dialects — it goes through TypeORM
   repositories/query builders.
 
-**Swap path to MySQL** (for interview discussions):
+**Swap path to MySQL:**
 
 1. `npm i mysql2`; switch the `type` in `src/database/typeorm.options.ts` and
    the driver in `data-source.ts`.

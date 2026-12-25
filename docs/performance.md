@@ -1,8 +1,8 @@
 # Performance notes
 
 Performance here means: **the hot paths are bounded queries, and the failure
-paths are bounded retries.** This page documents each decision so it can be
-defended in an interview.
+paths are bounded retries.** This page documents the reasoning behind each
+decision.
 
 ## 1. No N+1 queries
 
